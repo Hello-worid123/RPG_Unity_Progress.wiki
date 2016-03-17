@@ -51,3 +51,24 @@
 3 - What obstacles are impeding my progress?
 
 以前没接触过此类游戏项目的开发，进度缓慢，例如对于界面风格的选择一直犹豫。
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+郭福祥
+
+
+
+1 - What did I accomplished since the last Scrum?
+熟悉github的使用，对以前同类型的游戏进行了解和调查，了解其突出的地方和还存在的不足，尽量在这个游戏开发中有我们自己的想法，并实现。
+
+2 - What will I do until the next Scrum?
+
+对同类型的游戏的技能进行体验，优化和改进我们的技能系统，初步修复呈现的漏洞。
+
+3 - What obstacles are impeding my progress?
+
+在这个过程中，由于对C#语言的运用还不太熟悉，特别是开发游戏技能系统这一块，请教了何伟明同学后问题得到解决。
+
