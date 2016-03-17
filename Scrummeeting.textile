@@ -30,3 +30,24 @@
 3 - What obstacles are impeding my progress?
 
 对技能的选择，毕竟游戏的技能太多，这造成了一定的影响。
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+潘鸿斯
+
+1 - What did I accomplished since the last Scrum?
+
+学习github的使用，在github上完成相关任务并初步学习了游戏项目所需要的程序语法。
+
+2 - What will I do until the next Scrum?
+
+进一步学习技能系统的开发,尝试编写优化技能系统。
+
+3 - What obstacles are impeding my progress?
+
+对于界面风格的选择有所犹豫。
