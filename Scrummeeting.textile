@@ -50,4 +50,4 @@
 
 3 - What obstacles are impeding my progress?
 
-对于界面风格的选择有所犹豫。
+以前没接触过此类游戏项目的开发，进度缓慢，例如对于界面风格的选择一直犹豫。
