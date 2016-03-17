@@ -72,3 +72,20 @@
 
 在这个过程中，由于对C#语言的运用还不太熟悉，特别是开发游戏技能系统这一块，请教了何伟明同学后问题得到解决。
 
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+梁卓凡
+
+
+1 – What did I accomplished since the last Scrum?
+
+了解和学会使用gifhub,同时利用gifhub上的资源来帮助自己学习游戏制作
+
+2 – What will I do until the next Scrum?
+
+学习游戏制作的基础，先学习和熟练使用unity3d
+
+3 – What obstacles are impeding my progress?
+
+一个rpg游戏的角色都有相应的技能，制作与角色相适应的技能需要各方面的考虑
