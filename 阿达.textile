@@ -1,0 +1,15 @@
+ID	NAME &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	HOW TO DEMO   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	status
+
+1	作为一个玩家，我想要注册和登陆游戏账号&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	开始打开游戏，出现登陆与注册界面，老玩家直接输入账号登陆游戏，新用户注册账号后登陆游戏。	ready to go
+
+2	作为一个玩家，我想要选择不同的游戏角色&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	游戏里有魔法师，剑士两种不同的角色供玩家选择。新玩家选择角色进行游戏，旧用户读取存档进行游戏。	ready to go
+
+3	作为一个玩家，我想游戏里面有背包系统。&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	游戏里面的物品有多种，比如消耗品、装备、其他类别。	ready to go
+
+4	作为一个玩家，我想要游戏拥有培养人物的系统。&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	玩家在游戏里面拥有自己的属性和信息，每种人物属性有多种方法。	ready to go
+
+5	作为一个玩家，我想要每种角色都有炫酷的技能。&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	每种角色都设置了不同的技能，玩家通过升级学习新的技能。 	ready to go
+
+6	作为一个玩家，我想这个游戏里有丰富的怪物系统。&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	游戏开发了丰富的怪物系统，NPC（Non-Player Character）会交给玩家任务让玩家完成。	ready to go
+
+7	作为一个玩家，我想和这个游戏的玩家进行交流。	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;玩家之间可以通过聊天和交易系统和其他玩家进行聊天和交易，还可以通过玩家对战系统进行对战。	ready to go
