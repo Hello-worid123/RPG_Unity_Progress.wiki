@@ -53,8 +53,6 @@
 <td>玩家可以控制角色上下移动，进行跳跃，释放技能</td>
 <td>ready to go</td>
 </tr>
-
-
 </table>
 
 
