@@ -54,6 +54,9 @@
 
 
 </table>
+
+
+
 ID	NAME &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	HOW TO DEMO   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	status
 
 1	作为一个玩家，我想要注册和登陆游戏账号&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	开始打开游戏，出现登陆与注册界面，老玩家直接输入账号登陆游戏，新用户注册账号后登陆游戏。	ready to go
