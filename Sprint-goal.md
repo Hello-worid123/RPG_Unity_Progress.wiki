@@ -25,6 +25,7 @@ Decompose each story into tasks
 ○ Developer: all of us
 
 ○ Time: several hours
+
 ● #T2
 
 ○ Developer: 何伟明、郭福祥、温剑锐
@@ -42,3 +43,4 @@ Decompose each story into tasks
 ○ Developer: all of us
 
 ○ Time: about one day
+
