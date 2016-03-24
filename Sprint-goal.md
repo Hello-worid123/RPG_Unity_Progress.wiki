@@ -51,43 +51,81 @@ Label
 Sprint 2  backlog
 
 Decompose each story into tasks
+
 ● #US3
+
 ○ #T5 – 确定物品属性，编写物品类
+
 ○ #T6 – 根据物品类的各种属性，利用代码将属性可视化。
+
 ● #T5
+
 ○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
 ○ Time: our to six hours about three days
+
 ● #T6
+
 ○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
 ○ Time: four to six hours about three days 
 
 ● #US4 –作为一个玩家，我想要每种角色都有炫酷的技能。
+
 Label
+
 Sprint 3  backlog
+
 Decompose each story into tasks
+
 ● #US4
+
 ○ #T7 – 确定技能属性，编写技能类
+
 ○ #T8 – 初步编写技能功能方法类
+
 ○ #T9 – 根据技能类的各种属性，利用代码将属性可视化。
+
 ● #T7
+
 ○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
-○ Time: four to six hours about three days 
-● #T8
-○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
-○ Time: four to six hours about three days 
-● #T9
-○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
-○ Time: four to six hours about three days 
-● #US5 – 作为一个玩家，我想要游戏拥有培养人物的系统
-Label
-Sprint 4  backlog
-Decompose each story into tasks
-● #US5
-○ #T10 – 确定人物的各种属性，编写人物属性类
-○ #T11 – 根据任务的各种属性，利用代码将属性可视化。
-● #T10
-○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
 ○ Time: four to six hours about three days
-● #T11
+ 
+● #T8
+
 ○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
+○ Time: four to six hours about three days
+ 
+● #T9
+
+○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
+○ Time: four to six hours about three days
+ 
+● #US5 – 作为一个玩家，我想要游戏拥有培养人物的系统
+
+Label
+
+Sprint 4  backlog
+
+Decompose each story into tasks
+
+● #US5
+
+○ #T10 – 确定人物的各种属性，编写人物属性类
+
+○ #T11 – 根据任务的各种属性，利用代码将属性可视化。
+
+● #T10
+
+○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
+○ Time: four to six hours about three days
+
+● #T11
+
+○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
 ○ Time: four to six hours about three days
