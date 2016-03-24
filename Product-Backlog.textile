@@ -13,3 +13,5 @@ ID	NAME &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 6	作为一个玩家，我想这个游戏里有丰富的怪物系统。&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	游戏开发了丰富的怪物系统，NPC（Non-Player Character）会交给玩家任务让玩家完成。	ready to go
 
 7	作为一个玩家，我想和这个游戏的玩家进行交流。	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;玩家之间可以通过聊天和交易系统和其他玩家进行聊天和交易，还可以通过玩家对战系统进行对战。	ready to go
+
+7	作为一个玩家，我想灵活控制我的角色。	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;玩家可以控制角色上下移动，进行跳跃，释放技能。	ready to go
