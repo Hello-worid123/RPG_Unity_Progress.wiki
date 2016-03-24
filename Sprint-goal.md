@@ -129,3 +129,29 @@ Decompose each story into tasks
 ○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
 
 ○ Time: four to six hours about three days
+
+● #US6 – 作为一个玩家，我想灵活控制我的角色
+
+Label
+
+Sprint 5 backlog
+
+Decompose each story into tasks
+
+● #US6
+
+○ #T12 – 利用有限状态机思想编写角色移动代码
+
+○ #T13 – 编写摄像机代码。
+
+● #T12
+
+○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
+○ Time: our to six hours about three days
+
+● #T13
+
+○ Developer: all of us 何伟明、郭福祥、温剑锐、潘鸿斯、梁卓凡
+
+○ Time: four to six hours about three days
