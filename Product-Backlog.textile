@@ -1,13 +1,13 @@
 <table border="1">
 <tr>
 <td>ID</td>
-<th>作为</th>
-<th>做什么</th>
-<td>优先级</td>
+<th>FUNCTION</th>
+<th>HOW TO DEMO</th>
+<td>status</td>
 </tr>
 <tr>
-<td>Us1</td>
-<td rowspan=4 align="center">志愿者</td>
+<td>1</td>
+<td>作为一个玩家，我想要注册和登陆游戏账号</td>
 <td>注册登陆(邮箱，密码）</td>
 <td>3</td>
 </tr>
