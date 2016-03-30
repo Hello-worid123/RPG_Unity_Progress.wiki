@@ -27,7 +27,7 @@ Scrum Master——温剑锐
 
 # Idea Proposal
 
-<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Idea-Proposal">idea proposal
+<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Idea-Proposal" target=_blank>idea proposal
 
 # Product Backlog
 
