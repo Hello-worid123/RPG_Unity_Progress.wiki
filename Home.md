@@ -1,7 +1,3 @@
-# App name
-
-LordWay
-
 # Team
 
 何伟明 1043017207@qq.com
@@ -20,6 +16,17 @@ LordWay
 Scrum Master——温剑锐
 
 开发团队——何伟明  温剑锐 潘鸿斯  郭福祥   梁卓凡
+
+
+# App name
+
+LordWay
+
+
+
+# Tools
+
+c#, visual studio 2013,Unity3D
 
 # Short Description of the App
 
