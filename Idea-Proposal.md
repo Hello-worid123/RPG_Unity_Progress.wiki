@@ -33,6 +33,7 @@ Lord way
 
 开发人员水平还有限，开发时间较长，功能也没有很完善，后期维护困难，如何留住玩家也是一个难题
 。
+
 10.What similar apps exist on the market? (at least 5 apps)
 
 英雄传说、悍将传世、英杰传、圣徒之战、传奇世界。
