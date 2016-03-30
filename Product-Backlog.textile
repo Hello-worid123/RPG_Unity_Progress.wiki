@@ -1,7 +1,7 @@
 <table border="1">
 <tr>
 <th>ID</th>
-<th>USER</th>
+<th>TARGET</th>
 <th>FUNCTION</th>
 <th>STORY</th>
 <th>PRIORITY</th>
@@ -63,7 +63,7 @@
 </tr>
 <tr>
 <td>9</td>
-<td>新/老玩家</td>
+<td>怪物</td>
 <td>怪物AI系统</td>
 <td>怪物有自己的AI（巡逻，寻找敌人，攻击等）</td>
 <td>6</td>
