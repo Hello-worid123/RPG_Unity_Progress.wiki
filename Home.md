@@ -37,12 +37,12 @@ c#, visual studio 2013,Unity3D
 
 # Product Backlog
 
-<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Product-Backlog">product backlog
+<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Product-Backlog" target=_blank>product backlog
 
 
 # Sprint
 
-<a href="#">sprint1
+<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Sprint1" target=_blank>sprint1
 
 <a href="#">sprint2
 
