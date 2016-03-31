@@ -21,17 +21,11 @@ T2. 准备素材（图集，模型等）
 T3.设计界面UI
 
 
-
-## Assign the tasks to dev
-
 us2
 
 T1. 利用有限状态机思想编写角色移动代码
 
 T2. 编写摄像机代码。
-
-
-
 
 ## Assign the tasks to dev
 
