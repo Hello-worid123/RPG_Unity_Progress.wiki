@@ -50,7 +50,7 @@ c#, visual studio 2013,Unity3D
 
 <a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Scrum-meeting-1" target=_blank>Scrum meeting1
 
-<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Scrum-meeting-2" target=_blank>Scrum meeting1
+<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Scrum-meeting-2" target=_blank>Scrum meeting2
 
 # Demo
 
