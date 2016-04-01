@@ -30,7 +30,7 @@ T2. 设计怪物的逻辑AI
 T3.根据逻辑编写代码
 
 ## Assign the tasks to dev
-us1
+us4
 
 T1 developer：温剑锐 time：一周
 
@@ -38,7 +38,7 @@ T2 developer:梁卓凡 time：一周
 
 T3 developer: 郭福祥，潘鸿斯 time：一周
 
-us2
+us5
 
 T1 developer：何伟明 time：一周
 
