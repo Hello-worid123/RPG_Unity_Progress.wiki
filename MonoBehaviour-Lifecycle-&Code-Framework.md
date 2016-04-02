@@ -6,4 +6,5 @@
 <br></br>
 
 Unity3D脚本的生命周期(方法执行顺序)
+
 <img src="http://d.pcs.baidu.com/thumbnail/ac0a1c14621e9187d2c2fd9e55579720?fid=3563203961-250528-28390354089724&time=1459609200&rt=pr&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-jXvmiEYsqONlgUo0fzesUdh6tEc%3d&expires=8h&chkbd=0&chkv=0&dp-logid=2156583623682698625&dp-callid=0&size=c10000_u10000&quality=90">
