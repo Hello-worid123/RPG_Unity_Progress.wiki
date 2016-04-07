@@ -45,7 +45,9 @@ c#, visual studio 2013,Unity3D
 
 <a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Sprint1" target=_blank>sprint1
 
-<a href="#">sprint2
+<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Sprint2" target=_blank>sprint2
+
+<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/Sprint3" target=_blank>sprint3
 
 # Scrum Meeting
 
