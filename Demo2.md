@@ -1,1 +1,1 @@
-<a href="http://pan.baidu.com/play/video#video/path=%2F%E6%88%91%E7%9A%84%E8%B5%84%E6%BA%90%2F%E5%BD%95%E5%83%8F9.avi&t=-1" target=_blank>Demo2
+<a href="http://pan.baidu.com/s/1nuDQLdf" target=_blank>Demo2
