@@ -24,9 +24,6 @@ LordWay
 
 
 
-# Tools
-
-c#, visual studio 2013,Unity3D
 
 
 # Short Description of the App
