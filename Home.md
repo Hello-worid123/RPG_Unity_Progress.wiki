@@ -28,8 +28,6 @@ LordWay
 
 c#, visual studio 2013,Unity3D
 
-# 框架
-<a href="https://github.com/Hello-worid123/RPG_Unity_Progress/wiki/MonoBehaviour-Lifecycle-&Code-Framework">MonoBehaviour Lifecycle &Code Framework
 
 # Short Description of the App
 
