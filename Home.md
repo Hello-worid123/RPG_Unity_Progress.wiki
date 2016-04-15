@@ -66,4 +66,3 @@ c#, visual studio 2013,Unity3D
 
 <a href="http://pan.baidu.com/s/1nuDQLdf" target=_blank>Demo2
 
-<a href="http://pan.baidu.com/s/1nuDQLdf" target=_blank>Demo3
