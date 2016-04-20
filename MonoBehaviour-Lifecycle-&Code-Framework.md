@@ -8,7 +8,7 @@
 <a href="http://pan.baidu.com/s/1slgPjid" target="_blank">怪物AI逻辑思想2
 
 
-![](http://pan.baidu.com/s/1qYkUWMS" target="_blank)
+
 
 
 
