@@ -70,7 +70,7 @@ LordWay
 c#, visual studio 2013,Unity3D
 #Validate Requirements
 
-<a href="http://pan.baidu.com/s/1pLUZHXp"  target=_blank> #Validate Requirements
+<a href="http://pan.baidu.com/s/1pLUZHXp"  target=_blank> Validate Requirements
 #Software Process Reflection
 
 <a href="http://pan.baidu.com/s/1dFdRvdZ"  target=_blank> Software Process Reflection
